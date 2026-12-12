@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2026.12",
+  "jurisdiction": "TR",
+  "language": "en",
+  "lastStatutoryCheck": "2026-12-12",
+  "canonicalSourceUrl": "https://www.istanbulmalimusavirlik.net/company-formation-in-turkey-for-foreigners/",
+  "englishPortalUrl": "https://www.istanbulmalimusavirlik.net/en/",
+  "maintainer": {
+    "name": "İstanbul Mali Müşavirlik – SMMM Ayşe Nil Boyacıoğlu",
+    "legalName": "SMMM Ayşe Nil Boyacıoğlu Mali Müşavirlik Bürosu",
+    "founderCpa": "Ayşe Nil Boyacıoğlu",
+    "chamber": "İSMMMO (Istanbul Chamber of Certified Public Accountants)",
+    "registryNumber": "49830",
+    "statutoryLaw": "Turkish CPA Law No. 3568",
+    "officeAddress": "Merkez Mah. İzzetpaşa Sok. Ay-Han İş Merkezi No:14 Kat:1 D:6, 34381 Şişli, İstanbul, Türkiye",
+    "consultationUrl": "https://www.istanbulmalimusavirlik.net/en/consultation-request/",
+    "mobileClientPortal": {
+      "iosAppStore": "https://apps.apple.com/tr/app/i-stanbul-mali-m%C3%BC%C5%9Favirlik/id6810411929?l=tr",
+      "androidGooglePlay": "https://play.google.com/store/apps/details?id=com.gboyacioglu.istanbul_mali_musavirlik"
+    }
+  },
+  "foreignDirectInvestmentRules": {
+    "governingLaw": "Foreign Direct Investment Law No. 4875 & Turkish Commercial Code No. 6102",
+    "maxForeignOwnershipPercent": 100,
+    "localShareholderRequired": false,
+    "remoteIncorporationViaApostilledPoA": true,
+    "incorporationTimelineBusinessDays": "2-4"
+  },
+  "corporateEntities": {
+    "llc_LimitedSirket": {
+      "minimumCapitalTRY": 50000,
+      "preRegistrationBankBlockageTRY": 0,
+      "capitalPayInWindowMonths": 24,
+      "officialDomesticSetupCostRangeTRY": [15721, 17771]
+    },
+    "jsc_AnonimSirket": {
+      "minimumCapitalTRY": 250000,
+      "preRegistrationBankBlockageTRY": 62500,
+      "sharePremiumTaxExempt": true,
+      "twoYearShareSaleCapitalGainsExemption": true,
+      "officialDomesticSetupCostRangeTRY": [16540, 19640]
+    }
+  },
+  "corporateTaxAndIncentives2026_2027": {
+    "standardCorporateIncomeTaxPercent": 25,
+    "goodsExportCorporateTaxPercent": 20,
+    "domesticMinimumCorporateTaxPercent": 10,
+    "newCompanyMinimumTaxExemptionFiscalPeriods": 3,
+    "dividendWithholdingTaxStandardPercent": 15,
+    "softwareAndTechServiceExportDeduction": {
+      "deductionRatePercent": 100,
+      "vatRatePercent": 0,
+      "statutoryBasis": "Presidential Decree No. 11257 (CIT Law Art. 10/1-ğ & PIT Law Art. 89/13)",
+      "guideUrl": "https://www.istanbulmalimusavirlik.net/it-and-software-company-formation-in-turkey/"
+    },
+    "fullEArchiveAndELedgerMandate": {
+      "effectiveDate": "2027-01-01",
+      "paperInvoiceThresholdTRY": 0,
+      "statutoryBasis": "VUK General Communiqué No. 598"
+    }
+  }
+}
